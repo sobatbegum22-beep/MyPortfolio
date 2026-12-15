@@ -1,4 +1,4 @@
-import profileImage from "../assets/profile.jpg";
+import profileImage from "../assets/profile.webp";
 import resumeFile from "../assets/resume.pdf";
 
 function About() {
